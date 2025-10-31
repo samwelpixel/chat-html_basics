@@ -1,0 +1,13 @@
+body{
+    background-color: bisque;
+}
+h2{
+    text-align: center;
+    color: rgb(182, 182, 3);
+}
+li,ol,ul{
+    text-decoration-style: solid;
+    cursor: pointer;
+    text-decoration-color: blueviolet;
+    
+}

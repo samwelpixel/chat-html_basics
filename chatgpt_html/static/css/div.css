@@ -1,0 +1,22 @@
+.cars{
+    background-color: aqua;
+    padding: 20px;
+    margin: 20px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    border: 2px dotted black;
+    text-align: center;
+    color: white;
+}
+.fruits{
+    background-color: blue;
+    padding: 25px;
+    margin: 15px;
+    border: 3px solid burlywood;
+}
+
+#computer{
+    background-color: #a61fd3;
+    padding: 25px;
+    margin: 15px;
+    border: 3px solid red;
+}
